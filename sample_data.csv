@@ -1,0 +1,11 @@
+Gender,City,Education,MaritalStatus,IncomeLevel,Purchased
+Male,Berlin,Bachelors,Single,Medium,Yes
+Female,Munich,Masters,Married,High,No
+Male,Hamburg,PhD,Single,High,Yes
+Female,Berlin,HighSchool,Married,Low,No
+Male,Cologne,Bachelors,Single,Medium,Yes
+Female,Munich,Bachelors,Divorced,Medium,No
+Male,Hamburg,Masters,Married,High,Yes
+Female,Cologne,HighSchool,Single,Low,No
+Male,Berlin,Masters,Divorced,High,Yes
+Female,Hamburg,Bachelors,Married,Medium,No
